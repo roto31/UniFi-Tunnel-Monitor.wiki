@@ -12,7 +12,9 @@ This project provides two complementary monitors for a **site-to-site IPsec VPN*
 | [[Architecture]] | Full architecture, data flow, dedup tree, state machine, topology (Mermaid) |
 | [[Placeholders-Reference]] | Every `REPLACE_WITH_*` placeholder and what to fill in |
 | [[macOS-Monitor]] | Install, config, CLI, runbook, testing (Mac / launchd / SwiftBar) |
+| [[Menu-Bar-App]] | Native SwiftUI app with first-launch setup wizard (Mermaid) |
 | [[UniFi-Gateway-Monitor]] | Install, config, CLI, runbook (UniFi / systemd) |
+| [[Build-and-Release]] | `.app` + `.pkg` build, codesigning, notarization, GitHub Actions (Mermaid) |
 
 ---
 

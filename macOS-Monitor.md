@@ -7,6 +7,11 @@ and exposes status to a SwiftBar menu-bar plugin and a `tunnel-check` CLI.
 This is the **Mac side**. The matching UniFi-gateway side lives in
 [UniFi gateway side](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/unifi).
 
+> 💡 The native SwiftUI menu bar app (`Tunnel Monitor.app`) is documented
+> separately in [[Menu-Bar-App]]. It replaces the SwiftBar plugin for users
+> who prefer a one-click installer over a shell-script plugin. The daemon
+> itself (this page) is identical in either case.
+
 ---
 
 ## What it does

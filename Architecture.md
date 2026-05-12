@@ -350,3 +350,42 @@ flowchart LR
 
 If you ever wonder "what reads this file?" or "what writes this file?", this
 diagram is the answer.
+
+---
+
+## 9. Menu-bar app layer
+
+The SwiftUI `Tunnel Monitor.app` is a thin viewer + operator console on top
+of the bash daemon. It does not run health checks. It reads `state.json`,
+calls `tunnel-check` and `launchctl`, and writes `config.env` through an
+`osascript` admin prompt during first-launch setup.
+
+```mermaid
+flowchart LR
+    subgraph APP["Tunnel Monitor.app"]
+        MS["MonitorState<br/>(poll every 5 s)"]
+        SV["StatusView"]
+        SW["SetupWizardView"]
+        ACT["Actions"]
+    end
+
+    STATE[("/opt/tunnel-monitor/state.json")]
+    CFG[("/opt/tunnel-monitor/config.env<br/>0600 root wheel")]
+    CLI["/usr/local/bin/tunnel-check"]
+    LD["launchctl<br/>(system daemon)"]
+    OSA["osascript<br/>admin prompt"]
+
+    MS  -- "read 5 s" --> STATE
+    SV  -- "render" --> MS
+    SV  -- "open Setup" --> SW
+    SV  -- "buttons" --> ACT
+    SW  -- "Save" --> ACT
+    ACT -- "Process" --> CLI
+    ACT -- "do shell script with admin" --> OSA
+    OSA -- "kickstart -k" --> LD
+    OSA -- "install -m 0600 root wheel" --> CFG
+    CLI -- "reads / writes" --> STATE
+```
+
+See [[Menu-Bar-App]] for the per-component diagrams (first-launch sequence,
+status refresh loop, force-check action, setup-wizard validation).
