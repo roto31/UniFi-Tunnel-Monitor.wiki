@@ -30,34 +30,25 @@ SwiftBar). Together they give you:
 ├── PLACEHOLDERS.md          # every placeholder + what to set it to
 ├── LICENSE                  # MIT
 ├── docs/
-│   └── architecture.md      # architecture + data-flow + topology diagrams
-├── mac/                     # macOS side (launchd + SwiftBar)
+│   ├── README.md            # documentation index
+│   ├── getting-started.md   # overview + prerequisites
+│   ├── implementation-guide.md  # end-to-end replication
+│   ├── troubleshooting.md   # beginner + advanced runbooks
+│   ├── network-overview.md  # generic topology diagrams
+│   ├── architecture.md      # monitors, dedup, state machine
+│   ├── openvpn-site-to-site-migration.md
+│   └── wan-guard-openvpn-failover.md
+├── mac/                     # macOS side (launchd + SwiftBar + app)
 │   ├── README.md
 │   ├── install.sh
-│   ├── uninstall.sh
-│   ├── verify.sh
-│   ├── CHANGELOG.md
-│   └── payload/
-│       ├── opt/tunnel-monitor/
-│       │   ├── monitor.sh
-│       │   ├── send-email.sh
-│       │   ├── notify.sh
-│       │   ├── ssh-router-state.sh
-│       │   ├── tunnel-check
-│       │   └── config.env.template
-│       ├── LaunchDaemons/
-│       │   └── com.example.tunnel-monitor.plist
-│       └── SwiftBar/
-│           └── tunnel-monitor.30s.sh
-└── unifi/                   # UniFi gateway side (Linux + systemd)
-    ├── README.md
-    ├── install.sh
-    ├── monitor.sh
-    ├── send-email.sh
-    ├── tunnel-check
-    ├── tunnel-monitor.service
-    ├── tunnel-monitor.timer
-    └── config.env.template
+│   └── payload/ ...
+├── unifi/                   # UniFi gateway side (Linux + systemd)
+│   ├── README.md
+│   ├── install.sh
+│   └── wan-guard/           # optional dual-WAN DDNS guard
+├── linux/                   # LAN-client systemd port
+├── windows/                 # LAN-client PowerShell port
+└── tray-app/                # cross-platform .NET tray reader
 ```
 
 If you only want one side, copy the appropriate subfolder into its own repo —
@@ -94,6 +85,14 @@ flowchart LR
 
 See [[Architecture]] for the full set of
 diagrams (data flow, state machine, dedup decision tree, topology).
+
+**Additional guides:**
+
+- [[Getting-Started]]
+- [[Implementation-Guide]]
+- [[Troubleshooting]]
+- [[OpenVPN-Site-to-Site-Migration]] (when IPsec is blocked)
+- [[WAN-Guard-OpenVPN-Failover]]
 
 ---
 
@@ -162,14 +161,18 @@ sudo bash verify.sh
 ```
 
 Detailed instructions:
-- [[macOS-Monitor]] — macOS install + tuning + runbook
-- [[UniFi-Gateway-Monitor]] — UniFi install + tuning + runbook
+- [[Documentation-Index]] — documentation index
+- [[Getting-Started]] — overview
+- [[Implementation-Guide]] — full replication checklist
+- [[Troubleshooting]] — runbooks
+- [[macOS-Monitor]] — macOS install + tuning
+- [[UniFi-Gateway-Monitor]] — UniFi gateway install + tuning
 
 ---
 
 ## License
 
-[MIT](https://github.com/roto31/UniFi-Tunnel-Monitor/blob/main/LICENSE). No warranty. Don't run this in a production environment
+[MIT](LICENSE). No warranty. Don't run this in a production environment
 without reading the code first.
 
 ---

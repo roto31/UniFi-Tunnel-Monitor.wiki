@@ -1,9 +1,21 @@
 **[Home](Home)**
 
-### Documentation
+### Start here
+- [Documentation index](Documentation-Index)
+- [Getting started](Getting-Started)
+- [Implementation guide](Implementation-Guide)
+- [Troubleshooting](Troubleshooting)
+
+### Architecture & topology
 - [Repository overview](Repository-Overview)
 - [Architecture & diagrams](Architecture)
+- [Network overview](Network-Overview)
 - [Placeholders reference](Placeholders-Reference)
+
+### VPN transport
+- [OpenVPN site-to-site migration](OpenVPN-Site-to-Site-Migration)
+- [WAN Guard + OpenVPN failover](WAN-Guard-OpenVPN-Failover)
+- [WAN Guard install](WAN-Guard-Install)
 
 ### Deploy guides
 - [macOS monitor](macOS-Monitor)
