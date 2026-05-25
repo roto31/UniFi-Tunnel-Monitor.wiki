@@ -14,6 +14,8 @@ Source: [github.com/roto31/UniFi-Tunnel-Monitor](https://github.com/roto31/UniFi
 | [[Getting-Started]] | Overview, local hub vs remote spoke, prerequisites |
 | [[Implementation-Guide]] | End-to-end replication checklist |
 | [[Troubleshooting]] | Beginner steps + advanced diagnosis (if/then runbooks) |
+| [[Troubleshooting-Decision-Trees]] | **If → then** tables for every diagnosis |
+| [[Workflow-Diagrams]] | Mermaid: Mac flow, dual-WAN, OpenVPN path, incident workflow |
 
 ---
 
@@ -24,6 +26,7 @@ Source: [github.com/roto31/UniFi-Tunnel-Monitor](https://github.com/roto31/UniFi
 | [[Repository-Overview]] | Project goals, repo layout, quick diagram |
 | [[Architecture]] | Components, data flow, dedup tree, state machine (Mermaid) |
 | [[Network-Overview]] | Generic topology, dual WAN, monitoring flows (Mermaid) |
+| [[Workflow-Diagrams]] | Incident + install workflow diagrams (Mermaid) |
 | [[Placeholders-Reference]] | Every `REPLACE_WITH_*` config placeholder |
 
 ---

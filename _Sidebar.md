@@ -5,6 +5,8 @@
 - [Getting started](Getting-Started)
 - [Implementation guide](Implementation-Guide)
 - [Troubleshooting](Troubleshooting)
+- [Troubleshooting decision trees](Troubleshooting-Decision-Trees)
+- [Workflow diagrams](Workflow-Diagrams)
 
 ### Architecture & topology
 - [Repository overview](Repository-Overview)

@@ -13,7 +13,7 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | New to the project | [[Getting-Started]] |
 | Ready to deploy | [[Implementation-Guide]] |
 | Tunnel already up, need monitors | [[Architecture]] |
-| Something broke | [[Troubleshooting]] |
+| Something broke | [[Troubleshooting]] → [[Troubleshooting-Decision-Trees]] → [[Workflow-Diagrams]] |
 
 ---
 
@@ -42,6 +42,8 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Network-Overview]] | Generic topology (placeholder IPs) |
 | [[Implementation-Guide]] | End-to-end replication checklist |
 | [[Troubleshooting]] | Beginner steps + advanced diagnosis |
+| [[Troubleshooting-Decision-Trees]] | If/then decision tables for every diagnosis |
+| [[Workflow-Diagrams]] | Mermaid incident and install workflow diagrams |
 | [[Placeholders-Reference]] | Every config placeholder |
 
 ---
