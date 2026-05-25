@@ -4,7 +4,8 @@ Dual-audience guide: **quick steps** for beginners, **technical depth** for adva
 
 **Also see:**
 - [[Troubleshooting-Decision-Trees]] — **If [symptom], then [action]** tables for fast triage
-- [[Workflow-Diagrams]] — Mermaid flows (Mac diagnosis, dual-WAN, incident workflow, install order)
+- [[Troubleshooting-Decision-Tree-Diagrams]] — Mermaid flowchart for **each** decision tree branch
+- [[Workflow-Diagrams]] — architecture, dual-WAN timeline, install order, incident loop
 
 Alert diagnoses appear in **email subjects** and Mac **banner titles**. Match your symptom below.
 

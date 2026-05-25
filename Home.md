@@ -15,7 +15,8 @@ Source: [github.com/roto31/UniFi-Tunnel-Monitor](https://github.com/roto31/UniFi
 | [[Implementation-Guide]] | End-to-end replication checklist |
 | [[Troubleshooting]] | Beginner steps + advanced diagnosis (if/then runbooks) |
 | [[Troubleshooting-Decision-Trees]] | **If → then** tables for every diagnosis |
-| [[Workflow-Diagrams]] | Mermaid: Mac flow, dual-WAN, OpenVPN path, incident workflow |
+| [[Troubleshooting-Decision-Tree-Diagrams]] | Mermaid flowchart for each decision tree branch |
+| [[Workflow-Diagrams]] | Mermaid: architecture, dual-WAN timeline, install order |
 
 ---
 

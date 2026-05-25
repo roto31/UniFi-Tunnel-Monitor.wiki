@@ -2,7 +2,7 @@
 
 **If [symptom], then [action].** First matching branch wins unless noted.
 
-Companion pages: [[Troubleshooting]] (step-by-step), [[Workflow-Diagrams]] (Mermaid flows), [[Network-Overview]], [[Architecture]].
+Companion pages: [[Troubleshooting]] (step-by-step), [[Troubleshooting-Decision-Tree-Diagrams]] (Mermaid for each tree), [[Workflow-Diagrams]], [[Network-Overview]], [[Architecture]].
 
 Configure placeholder values via [[Placeholders-Reference]].
 
@@ -142,4 +142,6 @@ Full runbook: [[WAN-Guard-OpenVPN-Failover]].
 
 ## Visual flows
 
-See [[Workflow-Diagrams]] for Mermaid charts: Mac diagnosis flow, dual-WAN timeline, operator incident workflow, install order.
+**Decision tree flowcharts (this page as diagrams):** [[Troubleshooting-Decision-Tree-Diagrams]] — master triage, tunnel down, OpenVPN, dual-WAN, DDNS, dedup, email, firmware, IPsec.
+
+**General workflows:** [[Workflow-Diagrams]] — architecture, dual-WAN timeline, install order, operator incident loop.

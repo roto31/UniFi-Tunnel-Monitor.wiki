@@ -6,6 +6,7 @@
 - [Implementation guide](Implementation-Guide)
 - [Troubleshooting](Troubleshooting)
 - [Troubleshooting decision trees](Troubleshooting-Decision-Trees)
+- [Decision tree diagrams](Troubleshooting-Decision-Tree-Diagrams)
 - [Workflow diagrams](Workflow-Diagrams)
 
 ### Architecture & topology

@@ -43,6 +43,7 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Implementation-Guide]] | End-to-end replication checklist |
 | [[Troubleshooting]] | Beginner steps + advanced diagnosis |
 | [[Troubleshooting-Decision-Trees]] | If/then decision tables for every diagnosis |
+| [[Troubleshooting-Decision-Tree-Diagrams]] | Mermaid flowchart per decision tree section |
 | [[Workflow-Diagrams]] | Mermaid incident and install workflow diagrams |
 | [[Placeholders-Reference]] | Every config placeholder |
 
