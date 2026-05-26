@@ -17,6 +17,8 @@ Source: [github.com/roto31/UniFi-Tunnel-Monitor](https://github.com/roto31/UniFi
 | [[Troubleshooting-Decision-Trees]] | **If → then** tables for every diagnosis |
 | [[Troubleshooting-Decision-Tree-Diagrams]] | Mermaid flowchart for each decision tree branch |
 | [[Workflow-Diagrams]] | Mermaid: architecture, dual-WAN timeline, install order |
+| [[Spoke-Monitoring]] | Optional remote-site monitors (inverted topology) |
+| [[Spoke-Templates]] | Spoke deploy scripts + config templates |
 
 ---
 
@@ -51,6 +53,8 @@ Monitors work over **IPsec or OpenVPN** — they ping `REMOTE_LAN_IP`; transport
 | [[macOS-Monitor]] | Mac install, CLI, alert runbook, failure drills |
 | [[Menu-Bar-App]] | SwiftUI menu bar app + setup wizard |
 | [[UniFi-Gateway-Monitor]] | Gateway install, CLI, alert runbook |
+| [[Spoke-Monitoring]] | Optional spoke gateway + remote LAN monitors |
+| [[Spoke-Templates]] | Spoke `config.env` templates + deploy scripts |
 | [[Build-and-Release]] | `.app` / `.pkg`, codesign, GitHub Actions |
 
 ---

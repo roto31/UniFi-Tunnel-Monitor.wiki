@@ -2,11 +2,6 @@
 
 Dual-audience guide: **quick steps** for beginners, **technical depth** for advanced operators.
 
-**Also see:**
-- [[Troubleshooting-Decision-Trees]] — **If [symptom], then [action]** tables for fast triage
-- [[Troubleshooting-Decision-Tree-Diagrams]] — Mermaid flowchart for **each** decision tree branch
-- [[Workflow-Diagrams]] — architecture, dual-WAN timeline, install order, incident loop
-
 Alert diagnoses appear in **email subjects** and Mac **banner titles**. Match your symptom below.
 
 Placeholder IPs refer to [[Placeholders-Reference]].
@@ -173,7 +168,7 @@ SSH to gateway — if gateway ping to `REMOTE_LAN_IP` works but Mac fails, suspe
 If your **local hub** has two internet connections and the **backup uses CGNAT** (private `192.168.x` on WAN):
 
 - **Do not** point DDNS at the backup address.
-- Install [WAN Guard](../unifi/wan-guard/) and **turn off UniFi Dynamic DNS** on both WANs.
+- Install [[WAN-Guard-Install]] and **turn off UniFi Dynamic DNS** on both WANs.
 - When primary WAN is down, the VPN may stay offline until primary returns — that protects remote clients from dialing a bad address.
 
 Full guide: [[WAN-Guard-OpenVPN-Failover]].
@@ -201,12 +196,12 @@ ip -4 addr show WAN_GUARD_INTERFACE
 
 1. Confirm **same 512-char key** on both UniFi tunnels (copy/paste error is common).
 2. Remote modem: set **DMZ** to UniFi WAN IP **or** forward **UDP 1194** to UniFi.
-3. Try **UDP 8443** on **both** ends if 1194 fails ([migration guide]([[OpenVPN-Site-to-Site-Migration]])).
+3. Try **UDP 8443** on **both** ends if 1194 fails ([migration guide](openvpn-site-to-site-migration.md)).
 4. Remote tunnel **Remote hostname** must match your **DDNS**, not an old IP.
 
 ### Advanced
 
-**Hub/hub side logs:**
+**Hub gateway logs:**
 
 ```bash
 journalctl -t openvpn -n 100 | grep -E 'Initialization|timeout|ROUTE'
@@ -227,7 +222,7 @@ Reference: [Ubiquiti OpenVPN Site-to-Site](https://help.ui.com/hc/en-us/articles
 
 ### Beginner
 
-Symptoms: tunnel worked before, remote on Comcast/Xfinity-style modem, **IPsec never comes up** despite correct UniFi settings.
+Symptoms: tunnel worked before, remote site behind **ISP modem double-NAT**, **IPsec never comes up** despite correct UniFi settings.
 
 **Fix:** Migrate to OpenVPN — [[OpenVPN-Site-to-Site-Migration]]. IPsec UDP 500/4500 is blocked on some firmware revisions regardless of port forwards.
 
@@ -277,7 +272,7 @@ Verify timers:
 systemctl list-timers tunnel-monitor.timer wan-guard.timer
 ```
 
-Re-check `WAN_GUARD_INTERFACE` — interface names (`eth3`, `eth4`) can change.
+Re-check `WAN_GUARD_INTERFACE` — interface names (`eth0`, `eth2`, etc.) can change after firmware updates.
 
 ---
 

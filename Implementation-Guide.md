@@ -98,7 +98,7 @@ bash install.sh
 nano /data/tunnel-monitor/config.env   # WAN_GUARD_* keys
 ```
 
-UniFi checklist ([full doc]([[WAN-Guard-OpenVPN-Failover]])):
+UniFi checklist ([full doc](wan-guard-openvpn-failover.md)):
 
 - [ ] Disable Dynamic DNS on **CGNAT WAN**
 - [ ] Disable Dynamic DNS on **public WAN** (let WAN Guard own updates)
@@ -136,6 +136,17 @@ If you force specific clients over the VPN (e.g. streaming devices):
 | WAN Guard | `wan-guard status` | `in_sync` (if installed) |
 
 Simulate failure (advanced): see [[Troubleshooting]] and [[macOS-Monitor]] testing section.
+
+---
+
+## Phase 6b — Spoke monitors (optional)
+
+If the **remote site** should alert independently or you want a LAN client
+vantage there, install inverted monitors on the remote gateway (and
+optionally a remote Mac). **Do not** install WAN Guard on the spoke.
+
+See [[Spoke-Monitoring]] for generic steps and config
+inversion.
 
 ---
 

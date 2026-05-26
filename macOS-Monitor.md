@@ -5,12 +5,7 @@ perspective**, deduplicates against a sibling monitor on the UniFi gateway,
 and exposes status to a SwiftBar menu-bar plugin and a `tunnel-check` CLI.
 
 This is the **Mac side**. The matching UniFi-gateway side lives in
-[UniFi gateway side](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/unifi).
-
-> 💡 The native SwiftUI menu bar app (`Tunnel Monitor.app`) is documented
-> separately in [[Menu-Bar-App]]. It replaces the SwiftBar plugin for users
-> who prefer a one-click installer over a shell-script plugin. The daemon
-> itself (this page) is identical in either case.
+[[UniFi-Gateway-Monitor]].
 
 ---
 
@@ -46,7 +41,7 @@ its own checks — single source of truth.
 - [SwiftBar](https://github.com/swiftbar/SwiftBar) (optional; install with
   `brew install --cask swiftbar`).
 - A UniFi gateway on the same LAN running the sibling monitor from
-  [UniFi gateway side](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/unifi) (optional but the whole dedup story collapses
+  [[UniFi-Gateway-Monitor]] (optional but the whole dedup story collapses
   without it — the Mac will alert on its own with no de-duplication).
 - An SMTP account capable of authenticated submission on port 587.
   Tested with iCloud (`smtp.mail.me.com`), generic for any provider.
@@ -82,6 +77,23 @@ its own checks — single source of truth.
 ~/Library/Application Support/SwiftBar/Plugins/
 └── tunnel-monitor.30s.sh
 ```
+
+### Menu bar app (`app/`)
+
+The sanitized SwiftUI app lives in [`app/TunnelMonitor/`](app/TunnelMonitor/). It
+matches the private repo layout but uses `com.example.tunnel.monitor`,
+`com.example.tunnel-monitor` for LaunchDaemon kicks, `ROUTER_*` keys in the
+setup wizard, and reads `router_dedup` from `state.json`.
+
+- **Sync Swift from the private tree** (after you edit the main app under
+  `../../app/TunnelMonitor/`): from `Public/mac/`, run `bash sync-app-from-root.sh`
+- **Build** `.app` into the repo’s `build/dist/`: from `Public/mac/app/`, run
+  `bash build-app.sh`
+
+On first launch the app opens a **configuration sheet** for
+`/opt/tunnel-monitor/config.env` (admin password required to save). Use
+**Configure later** if you prefer `sudo vi`. To show the sheet again, use
+**Setup…** in the menu.
 
 ---
 

@@ -13,7 +13,7 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | New to the project | [[Getting-Started]] |
 | Ready to deploy | [[Implementation-Guide]] |
 | Tunnel already up, need monitors | [[Architecture]] |
-| Something broke | [[Troubleshooting]] → [[Troubleshooting-Decision-Trees]] → [[Workflow-Diagrams]] |
+| Something broke | [[Troubleshooting]] |
 
 ---
 
@@ -24,6 +24,8 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | Document | Description |
 |----------|-------------|
 | [[Architecture]] | Components, dedup, state machine, diagrams |
+| [[Spoke-Monitoring]] | Optional remote gateway + LAN monitors |
+| [[Spoke-Templates]] | Spoke config templates + deploy scripts |
 | [[macOS-Monitor]] | Mac / LAN-client install + CLI |
 | [[UniFi-Gateway-Monitor]] | UniFi gateway install + CLI |
 
@@ -42,9 +44,9 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Network-Overview]] | Generic topology (placeholder IPs) |
 | [[Implementation-Guide]] | End-to-end replication checklist |
 | [[Troubleshooting]] | Beginner steps + advanced diagnosis |
-| [[Troubleshooting-Decision-Trees]] | If/then decision tables for every diagnosis |
-| [[Troubleshooting-Decision-Tree-Diagrams]] | Mermaid flowchart per decision tree section |
-| [[Workflow-Diagrams]] | Mermaid incident and install workflow diagrams |
+| [[Troubleshooting-Decision-Trees]] | If/then decision tables |
+| [[Troubleshooting-Decision-Tree-Diagrams]] | Mermaid flowcharts |
+| [[Workflow-Diagrams]] | Incident and install workflow diagrams |
 | [[Placeholders-Reference]] | Every config placeholder |
 
 ---

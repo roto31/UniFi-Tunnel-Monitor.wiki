@@ -13,6 +13,8 @@
 - [Repository overview](Repository-Overview)
 - [Architecture & diagrams](Architecture)
 - [Network overview](Network-Overview)
+- [Spoke monitoring](Spoke-Monitoring)
+- [Spoke templates](Spoke-Templates)
 - [Placeholders reference](Placeholders-Reference)
 
 ### VPN transport
@@ -24,6 +26,8 @@
 - [macOS monitor](macOS-Monitor)
 - [Menu bar app](Menu-Bar-App)
 - [UniFi gateway monitor](UniFi-Gateway-Monitor)
+- [Spoke monitoring](Spoke-Monitoring)
+- [Spoke templates](Spoke-Templates)
 
 ### Packaging
 - [Build & release](Build-and-Release)

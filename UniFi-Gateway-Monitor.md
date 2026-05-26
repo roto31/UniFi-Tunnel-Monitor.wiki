@@ -8,7 +8,7 @@ Router 7 (UDR7) but works on any UniFi gateway that runs Linux + systemd
 the same toolchain.
 
 This is the **UniFi gateway side**. The matching macOS side lives in
-[macOS side](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac).
+[[macOS-Monitor]].
 
 ---
 
