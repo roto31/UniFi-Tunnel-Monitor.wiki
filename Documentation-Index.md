@@ -27,6 +27,12 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Spoke-Monitoring]] | Optional remote gateway + LAN monitors |
 | [[Spoke-Templates]] | Spoke config templates + deploy scripts |
 | [[macOS-Monitor]] | Mac / LAN-client install + CLI |
+| [[Tunnel-Monitor-App]] | **Tunnel Monitor.app** hub (GUI docs + screenshots) |
+| [[Tunnel-Monitor-App-Overview]] | GUI overview |
+| [[Tunnel-Monitor-App-Architecture]] | GUI architecture (Mermaid) |
+| [[Tunnel-Monitor-App-Setup]] | Install `.pkg` / wizard |
+| [[Tunnel-Monitor-App-Menu-Bar]] | Menu bar popover & actions |
+| [[Tunnel-Monitor-App-Troubleshooting]] | App troubleshooting |
 | [[UniFi-Gateway-Monitor]] | UniFi gateway install + CLI |
 
 ### VPN transport

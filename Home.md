@@ -46,12 +46,32 @@ Monitors work over **IPsec or OpenVPN** — they ping `REMOTE_LAN_IP`; transport
 
 ---
 
+## Tunnel Monitor.app (GUI)
+
+Full guide with screenshots and Mermaid diagrams: **[[Tunnel-Monitor-App]]** hub.
+
+| Page | Description |
+|------|-------------|
+| [[Tunnel-Monitor-App-Overview]] | What the app does / does not do |
+| [[Tunnel-Monitor-App-Architecture]] | Data flow, alerts, config save (diagrams) |
+| [[Tunnel-Monitor-App-Setup]] | `.pkg` and `install.sh` |
+| [[Tunnel-Monitor-App-Configuration-SMTP]] | SMTP section (+ screenshot) |
+| [[Tunnel-Monitor-App-Configuration-Topology]] | Tunnel IPs / DDNS (+ screenshot) |
+| [[Tunnel-Monitor-App-Configuration-Gateway-SSH]] | Dedup SSH (+ screenshot) |
+| [[Tunnel-Monitor-App-Configuration-Tuning]] | Thresholds & banners (+ screenshot) |
+| [[Tunnel-Monitor-App-Menu-Bar]] | Popover & actions (+ screenshot) |
+| [[Tunnel-Monitor-App-Dashboard]] | Dashboard window |
+| [[Tunnel-Monitor-App-Settings]] | UserDefaults preferences |
+| [[Tunnel-Monitor-App-Troubleshooting]] | App-specific fixes |
+
+---
+
 ## Deploy guides
 
 | Page | Description |
 |------|-------------|
 | [[macOS-Monitor]] | Mac install, CLI, alert runbook, failure drills |
-| [[Menu-Bar-App]] | SwiftUI menu bar app + setup wizard |
+| [[Menu-Bar-App]] | Legacy short reference → see [[Tunnel-Monitor-App]] |
 | [[UniFi-Gateway-Monitor]] | Gateway install, CLI, alert runbook |
 | [[Spoke-Monitoring]] | Optional spoke gateway + remote LAN monitors |
 | [[Spoke-Templates]] | Spoke `config.env` templates + deploy scripts |

@@ -1,24 +1,43 @@
-# Menu Bar App — Tunnel Monitor.app
+# Menu Bar App — Tunnel Monitor.app (legacy short page)
 
-A native SwiftUI menu-bar application that replaces the manual `tunnel-check`
-status view with a live `MenuBarExtra` window, a first-launch setup wizard
-that writes `/opt/tunnel-monitor/config.env`, and one-click buttons for every
-common operator action. The app **does not** run health checks of its own —
-it reads `state.json` and shells out to the `tunnel-check` CLI / `launchctl`
-just like the SwiftBar plugin does.
+> **Use the full wiki section:** [[Tunnel-Monitor-App]] (hub with screenshots, Mermaid diagrams, and a subsection per GUI surface).
 
-This page documents the sanitized public copy of the app under
-[`mac/app/`](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac/app).
+**Repo docs:** [docs/tunnel-monitor/](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/docs/tunnel-monitor) · **Source:** [`mac/app/`](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac/app)
+
+---
+
+## Quick map to new pages
+
+| Topic | Wiki |
+|-------|------|
+| Overview | [[Tunnel-Monitor-App-Overview]] |
+| Diagrams | [[Tunnel-Monitor-App-Architecture]] |
+| Install | [[Tunnel-Monitor-App-Setup]] |
+| SMTP / topology / SSH / tuning | [[Tunnel-Monitor-App-Configuration-SMTP]] … |
+| Popover | [[Tunnel-Monitor-App-Menu-Bar]] |
+| Dashboard / Settings | [[Tunnel-Monitor-App-Dashboard]], [[Tunnel-Monitor-App-Settings]] |
+| Fixes | [[Tunnel-Monitor-App-Troubleshooting]] |
+
+---
+
+## Summary (unchanged behavior)
+
+A native SwiftUI menu-bar application with `MenuBarExtra` popover, **Configuration**
+window, and operator actions. The app **does not** run health checks — it reads
+`state.json` and shells out to `tunnel-check` / `launchctl`.
 
 ---
 
 ## Highlights
 
-- **Single source of truth.** Polls `/opt/tunnel-monitor/state.json` every 5
-  seconds. The bash daemon remains responsible for actual ping / dig / ssh.
-- **First-launch configuration sheet.** On first run the app asks for the
-  exact set of values normally placed in `config.env`, then writes them as
-  `root:wheel 0600` via an `osascript` admin prompt.
+- **Traffic-light status.** Green = healthy, yellow = issues before alert threshold, red = tunnel down with downtime (`down_since` in `state.json`).
+- **Issue list.** Popover and Dashboard aggregate failed checks + diagnosis (DDNS drift, remote WAN, dedup, etc.).
+- **Customizable surfaces.** Settings toggles for menu bar dot, Dock icon, dashboard at launch, poll interval (5/15/30 s).
+- **Desktop widget (optional).** Build with XcodeGen + `app/TunnelMonitorXcode/` embeds WidgetKit extension; reads App Group snapshot synced by the app.
+- **Single source of truth.** Polls `/opt/tunnel-monitor/state.json` (default every 5 s). The bash daemon remains responsible for ping / dig / ssh.
+- **Configuration window** (`openWindow` id `setup`). Opened from **Setup…**,
+  first launch, or `AppWindowOpener` on the menu bar label. Writes
+  `config.env` as `root:wheel 0600` via admin `osascript` (not a popover sheet).
 - **Reads either dedup shape.** The same binary parses `udr7_dedup` or
   `router_dedup` from `state.json`, so private and sanitized deployments
   share the source tree.
@@ -36,47 +55,27 @@ This page documents the sanitized public copy of the app under
 ```mermaid
 flowchart TB
     subgraph APP["Tunnel Monitor.app"]
-        direction TB
-        TM["TunnelMonitorApp<br/>(MenuBarExtra)"]
-        SV["StatusView<br/>(popover)"]
-        SW["SetupWizardView<br/>(first-launch sheet)"]
-        MS["MonitorState<br/>(@MainActor poller, 5 s)"]
-        LI["LoginItem<br/>(SMAppService wrapper)"]
-        ACT["Actions<br/>(Process + osascript admin)"]
-        AB["AppBranding<br/>(Info.plist accessor)"]
-        WFM["WizardFieldLoader<br/>(Resources/wizard-fields.json)"]
-        CW["ConfigEnvWriter<br/>(serialize KEY=VAL)"]
+        TM[TunnelMonitorApp]
+        POP[MenuBarPopoverView]
+        SETUP[Configuration window SetupWizardView]
+        DASH[DashboardView]
+        OPENER[AppWindowOpener on menu label]
+        MS[MonitorState poller]
+        ACT[Actions]
     end
-
-    INFO[("Resources/Info.plist<br/>TMLaunchDaemonLabel<br/>TMDedupSectionTitle<br/>TMStatusBannerTitle")]
-    JSON[("Resources/wizard-fields.json<br/>section + field schema")]
-    STATE[("/opt/tunnel-monitor/state.json")]
-    LOG[("/opt/tunnel-monitor/monitor.log")]
-    CFG[("/opt/tunnel-monitor/config.env<br/>chmod 0600 root wheel")]
-    CLI["/usr/local/bin/tunnel-check"]
-    LD["launchctl<br/>(system daemon)"]
-    NC["macOS Notification Center"]
-    OS["osascript<br/>admin prompt"]
-
-    TM --> SV
-    TM --> SW
-    SV --> MS
-    SV --> LI
-    SV --> ACT
-    SW --> WFM
-    SW --> CW
-    SW --> ACT
-    ACT --> CLI
-    ACT --> LD
-    ACT --> OS
-    OS --> CFG
-    OS --> LD
-    AB --> INFO
+    STATE[("state.json")]
+    CFG[("config.env")]
+    TM --> POP
+    TM --> SETUP
+    TM --> DASH
+    TM --> OPENER
+    POP --> MS
+    DASH --> MS
+    SETUP --> CFG
+    POP --> ACT
     MS --> STATE
-    ACT --> LOG
-    SV --> AB
-    WFM --> JSON
-    CLI --> NC
+    OPENER --> SETUP
+    OPENER --> DASH
 ```
 
 ---
@@ -92,15 +91,16 @@ mac/app/
     │   ├── Info.plist                    # bundle ID, TM* branding keys, LSUIElement
     │   └── wizard-fields.json            # setup-wizard schema
     └── Sources/TunnelMonitor/
-        ├── TunnelMonitorApp.swift        # @main, MenuBarExtra, sheet
-        ├── StatusView.swift              # popover UI (checks, dedup, actions)
-        ├── SetupWizardView.swift         # first-launch + manual Setup sheet
-        ├── MonitorState.swift            # JSON decoder + 5-s poller
-        ├── Actions.swift                 # Process / osascript helpers
-        ├── LoginItem.swift               # SMAppService.mainApp wrapper
-        ├── AppBranding.swift             # Info.plist string accessor
-        ├── WizardFieldModels.swift       # Codable schema + JSON loader
-        └── ConfigEnvWriter.swift         # KEY="VAL" renderer + quote escape
+        ├── TunnelMonitorApp.swift        # MenuBarExtra, dashboard, setup windows
+        ├── MenuBarPopoverView.swift      # popover (no sheets/alerts)
+        ├── AppWindowOpener.swift         # openWindow dashboard + setup
+        ├── StatusView.swift              # DashboardView wrapper
+        ├── SetupWizardView.swift         # Configuration window content
+        ├── MonitorState.swift            # JSON decoder + timer poller
+        ├── MenuBarStatusModel.swift      # menu dot updates (CPU-safe)
+        ├── Actions.swift                 # async Terminal + launchctl
+        ├── LoginItem.swift               # SMAppService
+        └── ConfigEnvWriter.swift         # config.env writer
 ```
 
 Mirrors the private (`app/TunnelMonitor/`) layout one-for-one. Use
