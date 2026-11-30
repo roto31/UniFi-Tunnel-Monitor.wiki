@@ -81,6 +81,7 @@
 
 ### Deploy guides
 - [macOS monitor](macOS-Monitor)
+- [No-IP far-end updater](No-IP-Far-End-Updater)
 - [Menu bar app (legacy)](Menu-Bar-App)
 - [UniFi gateway monitor](UniFi-Gateway-Monitor)
 - [Spoke monitoring](Spoke-Monitoring)

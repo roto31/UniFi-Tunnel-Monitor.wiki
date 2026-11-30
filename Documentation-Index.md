@@ -39,6 +39,7 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Spoke-Monitoring]] | Optional remote gateway + LAN monitors |
 | [[Spoke-Templates]] | Spoke config templates + deploy scripts |
 | [[macOS-Monitor]] | Mac / LAN-client install + CLI |
+| [[No-IP-Far-End-Updater]] | Optional Mac No-IP updater → `REMOTE_WAN_IP_FILE` (Mermaid) |
 | [[Tunnel-Monitor-App]] | **Tunnel Monitor.app** hub (GUI docs + screenshots) |
 | [[Tunnel-Monitor-App-Overview]] | GUI overview |
 | [[Tunnel-Monitor-App-Architecture]] | GUI architecture (Mermaid) |
