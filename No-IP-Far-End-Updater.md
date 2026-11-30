@@ -50,12 +50,16 @@ Keys stay on your Mac only (`~/Library/Application Support/noip-farend/`). Never
 
 ## Install / status / remove
 
-From a checkout (or a copy of the script):
+**Tunnel Monitor.pkg 1.8.0+** places the script at `/opt/tunnel-monitor/noip-updater/` but does **not** enable it or store keys. From a checkout or after the pkg:
 
 ```zsh
-zsh mac/noip-updater/noip-mac.zsh install   # prompts for hostname, console name and keys
-zsh mac/noip-updater/noip-mac.zsh status
-zsh mac/noip-updater/noip-mac.zsh remove
+# After .pkg install (1.8.0+)
+zsh /opt/tunnel-monitor/noip-updater/noip-mac.zsh install
+zsh /opt/tunnel-monitor/noip-updater/noip-mac.zsh status
+zsh /opt/tunnel-monitor/noip-updater/noip-mac.zsh remove
+
+# Or from a git checkout
+zsh mac/noip-updater/noip-mac.zsh install
 ```
 
 `install` runs gated steps (tools → save keys → install updater → first forced update → LaunchAgent every 300s). Run install in Terminal on the Mac itself (not over SSH) so the agent can bootstrap.
