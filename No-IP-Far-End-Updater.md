@@ -50,7 +50,11 @@ Keys stay on your Mac only (`~/Library/Application Support/noip-farend/`). Never
 
 ## Install / status / remove
 
-**Tunnel Monitor.pkg 1.8.0+** places the script at `/opt/tunnel-monitor/noip-updater/` but does **not** enable it or store keys. From a checkout or after the pkg:
+**Tunnel Monitor.pkg 1.8.0+** places the script at `/opt/tunnel-monitor/noip-updater/` but does **not** enable it or store keys.
+
+**App (1.9.0+):** first-run optional No-IP pane, or **No-IP…** in the menu / Settings. The app runs `install --non-interactive` with secrets on **stdin** only (never argv). **Skip** is always OK.
+
+From Terminal (checkout or after the pkg):
 
 ```zsh
 # After .pkg install (1.8.0+)
@@ -60,9 +64,12 @@ zsh /opt/tunnel-monitor/noip-updater/noip-mac.zsh remove
 
 # Or from a git checkout
 zsh mac/noip-updater/noip-mac.zsh install
+
+# Non-interactive (KEY=VALUE on stdin — HOST CONSOLE API_KEY USER PASS EMAIL)
+zsh /opt/tunnel-monitor/noip-updater/noip-mac.zsh install --non-interactive
 ```
 
-`install` runs gated steps (tools → save keys → install updater → first forced update → LaunchAgent every 300s). Run install in Terminal on the Mac itself (not over SSH) so the agent can bootstrap.
+`install` runs gated steps (tools → save keys → install updater → first forced update → LaunchAgent every 300s). Run interactive install in Terminal on the Mac itself (not over SSH) so the agent can bootstrap.
 
 ## Connect to Tunnel Monitor
 

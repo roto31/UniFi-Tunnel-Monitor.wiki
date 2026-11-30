@@ -48,6 +48,8 @@ window, and operator actions. The app **does not** run health checks — it read
 - **Configuration window** (`openWindow` id `setup`). Opened from **Setup…**,
   first launch, or `AppWindowOpener` on the menu bar label. Writes
   `config.env` as `root:wheel 0600` via admin `osascript` (not a popover sheet).
+  **1.9.0+:** info popovers + docs links; optional **No-IP** window (`noip-setup`)
+  via **No-IP…** / first-run second step.
 - **Reads either dedup shape.** The same binary parses `udr7_dedup` or
   `router_dedup` from `state.json`, so private and sanitized deployments
   share the source tree.
