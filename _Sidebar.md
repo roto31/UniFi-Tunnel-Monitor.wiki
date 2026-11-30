@@ -32,6 +32,8 @@
 29. [Another way through](OpenVPN-Site-to-Site-Migration)
 30. [Build slowly, then release](Build-and-Release)
 
+- [Bonus: Your input, her end](No-IP-Far-End-Updater)
+
 **🔒 Afterword: Under the covers**
 
 - [Him](Tunnel-Monitor-App-Configuration-Gateway-SSH)

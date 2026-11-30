@@ -1,5 +1,39 @@
 # No-IP far-end updater (optional, macOS)
 
+<!-- story -->
+> ☕ **Bonus chapter: Your input, her end**
+>
+> *Adults-only fiction. Everyone in it is a grown-up and there by choice.*
+>
+> *Some time after The End, the address changed. It happened without asking, the way those things do. Sam was a long way from him, stretched across the bed with the laptop warm against her hip, and the name he'd been using for her pointed somewhere she no longer was.*
+>
+> <img src="images/story/noip-1.svg" width="640" alt="uplink_guy: You moved. sam_after_dark: My ISP moved me. New address. I just lay here and took it. uplink_guy: I can&#x27;t get to you. sam_after_dark: You don&#x27;t have to get to me. I&#x27;m the far end. You work me from yours. uplink_guy: No hands? sam_after_dark: No hands. No SSH. Just your input.">
+>
+> *She nudged the screen back until the camera had her from the shoulder down to where the red robe gave up. On his side: collar, gray T-shirt, forearms. A whole lot of distance, and one of him who knew what to do with it.*
+>
+> "Talk me through it," she said. "Don't skip anything."
+>
+> <img src="images/story/noip-2.svg" width="640" alt="uplink_guy: First I ask where you are. Politely. With a key. sam_after_dark: And the key stays where? uplink_guy: On my end. Always. sam_after_dark: Mm. Then what? uplink_guy: Every five minutes I check on you. sam_after_dark: Every five. Ambitious. uplink_guy: If nothing&#x27;s changed, I leave you alone. If something has, you get exactly one update.">
+>
+> *He sent it. One update, no more. Then he sat back, which she considered extremely rude, and watched the clock while she shifted on the sheets and watched him watch it.*
+>
+> <img src="images/story/noip-3.svg" width="640" alt="sam_after_dark: Again. uplink_guy: No. I already sent it. sam_after_dark: I haven&#x27;t felt it yet. uplink_guy: It takes a while to reach everywhere. I wait for you to catch up. sam_after_dark: How long are you going to make me wait? uplink_guy: Up to thirty minutes. sam_after_dark: You have been reading my documentation. uplink_guy: Slowly. Twice.">
+>
+> *Five minutes. He looked again. Not yet. She let the robe slide and asked if that counted as a change. He said, very steadily, that he only acted on drift. She drifted.*
+>
+> *Five more. His voice had gone low and careful, the voice of a man reading one line at a time. She did everything he said at her end, in her own order, at her own speed, and told him about it, because he couldn't reach and they both liked that he had to ask.*
+>
+> <img src="images/story/noip-4.svg" width="640" alt="sam_after_dark: And if the answer&#x27;s no? uplink_guy: Then I write down hold, and I hold. I don&#x27;t push. sam_after_dark: ...That might be the hottest thing you&#x27;ve said. uplink_guy: There. You resolve. sam_after_dark: All the way? uplink_guy: All the way. One clean line. sam_after_dark: Say it. uplink_guy: The far end is up. sam_after_dark: It certainly is. Stay on me.">
+>
+> *His Mac chimed.* 🟢 *Far end updated. Neither of them read the rest of the notification.*
+>
+> "The monitor only watches," he reminded her, a little hoarse.
+>
+> Sam reached for the lamp. "Then watch."
+>
+> [← Back to The End](Build-and-Release) · **[Afterword: Under the covers →](Tunnel-Monitor-App-Configuration-Gateway-SSH)**
+<!-- /story -->
+
 Optional companion for Tunnel Monitor: keep the **far site’s** No-IP A record current from a Mac at **your** site, without SSH into the far gateway. Every 5 minutes it reads the far console’s public IPv4 from the UniFi Site Manager API, updates No-IP only when DNS differs, and writes a one-line `current-ip` file for the Mac monitor.
 
 **In the repo:** [mac/noip-updater](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac/noip-updater) · [setup: optional remote WAN IP file](https://github.com/roto31/UniFi-Tunnel-Monitor/blob/main/docs/tunnel-monitor/03-setup-installation.md#optional-remote-wan-ip-file)
