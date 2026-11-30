@@ -1,5 +1,25 @@
 # Placeholders Reference
 
+<!-- story -->
+> 🔒 **Under the covers: Sam, then him**
+>
+> *The label, chapter 30*
+>
+> 💭 *Every value in here is a stand-in until somebody real fills it in. I have been very comfortable with stand-ins. They're sorted. They don't have opinions.*
+>
+> 💭 *Write the word, Sam. It's six letters. You've labeled forty bins without your hand doing that.*
+>
+> 💭 *If he laughs I'll say it's a networking joke.*
+>
+> 💭 *And him:* She turned off the meter.
+>
+> 💭 *I have had a lot of things that were only ever going to last three months. I know what that feels like from the start. This doesn't.*
+>
+> 💭 *She wrote me down.*
+>
+> [← Previous](Tunnel-Monitor-App-Configuration-SMTP) · **[Back to the start](Home)**
+<!-- /story -->
+
 Every value below appears as a placeholder somewhere in the repo. Replace it
 with a real value from your environment before deploying.
 

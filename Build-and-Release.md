@@ -1,5 +1,29 @@
 # Build & Release
 
+<!-- story -->
+> ☕ **Chapter 30 of 30: Build slowly, then release**
+>
+> *Last page. Signed, notarized, shipped.*
+>
+> *It had been a long build. Neither of them was in any state to discuss it. Her hair was a disaster, her robe was tied wrong, and neither of them had looked at a clock in hours. The camera, as ever, stopped at his collarbone, and she had stopped needing it to do anything else.*
+>
+> <img src="images/story/ch30-1.svg" width="640" alt="uplink_guy: We&#x27;re out of wiki. sam_after_dark: We are. uplink_guy: Same time tomorrow? I&#x27;ll tip.">
+>
+> *Sam reached past the lens. The little meter that had counted every minute since the first night went dark.*
+>
+> <img src="images/story/ch30-2.svg" width="640" alt="uplink_guy: Your meter&#x27;s off. sam_after_dark: I know. I turned it off. uplink_guy: Sam. That&#x27;s your job. sam_after_dark: The main room is my job. I love my job. This is something else.">
+>
+> *His hands came to rest on the desk. For once he was the one who didn't know where to look.*
+>
+> She took the marker, wrote one word on the blank label in her own small capitals, and held it up where he could read it: *UPLINK.*
+>
+> <img src="images/story/ch30-3.svg" width="640" alt="uplink_guy: ... uplink_guy: Tell me how you want to be looked at. sam_after_dark: Just like that. sam_after_dark: Hands where I can see them. uplink_guy: Yes, ma&#x27;am.">
+>
+> **The End.** Until the next release.
+>
+> [← Previous](OpenVPN-Site-to-Site-Migration) · **[Afterword: Under the covers →](Tunnel-Monitor-App-Configuration-Gateway-SSH)**
+<!-- /story -->
+
 This page documents how the macOS menu-bar app and the installable
 `.pkg` are built, signed, notarized, and distributed via GitHub Releases.
 The same build scripts run locally and inside the GitHub Actions workflow.

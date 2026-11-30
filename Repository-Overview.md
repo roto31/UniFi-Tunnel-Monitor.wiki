@@ -1,5 +1,17 @@
 # Tunnel Monitor — Two-Sided Site-to-Site VPN Health Watcher
 
+<!-- story -->
+> ☕ **Chapter 4 of 30: Two sides**
+>
+> *She scrolled to the table with the checkmarks and let him read it.*
+>
+> <img src="images/story/ch04-1.svg" width="640" alt="uplink_guy: Only one side does the self-healing. sam_after_dark: The gateway. uplink_guy: And only one side does notifications on screen. sam_after_dark: The Mac. Neither one does everything. They aren&#x27;t copies. They&#x27;re complementary. uplink_guy: One that acts and one that watches. sam_after_dark: Some of us can do both.">
+>
+> *There was a pause long enough to boil water.*
+>
+> [← Previous](Getting-Started) · **[Next chapter →](Architecture)**
+<!-- /story -->
+
 A pair of lightweight, dependency-light monitors for a **site-to-site IPsec VPN**
 between two UniFi sites. One side runs on a **UniFi gateway** (UDM / UDR / UDR7
 Linux+systemd), the other runs on a **Mac on the local LAN** (macOS launchd +

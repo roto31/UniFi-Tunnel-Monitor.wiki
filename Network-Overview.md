@@ -1,5 +1,19 @@
 # Network overview (generic topology)
 
+<!-- story -->
+> ☕ **Chapter 6 of 30: Both ends**
+>
+> <img src="images/story/ch06-1.svg" width="640" alt="sam_after_dark: Draw me your network. uplink_guy: Now? sam_after_dark: Hold it up to the camera.">
+>
+> *He did. The paper covered whatever the camera might have caught above his collar. It was a careful drawing, ruled lines, both sites, every cable. He had plainly spent far longer on it than any person needed to.*
+>
+> <img src="images/story/ch06-2.svg" width="640" alt="sam_after_dark: Oh, that&#x27;s lovely. uplink_guy: It&#x27;s too much. I get stuck on things. sam_after_dark: Don&#x27;t apologize to me for going deep.">
+>
+> *The paper stayed up a moment longer than it had to. He seemed to need it.*
+>
+> [← Previous](Architecture) · **[Next chapter →](Implementation-Guide)**
+<!-- /story -->
+
 Illustrative layout for a **local hub** + **remote spoke** deployment. Replace placeholder IPs with your values ([[Placeholders-Reference]]).
 
 ---

@@ -1,5 +1,15 @@
 # Tunnel Monitor.app — documentation hub
 
+<!-- story -->
+> ☕ **Chapter 8 of 30: The hub**
+>
+> *This was the part with pictures. A menu bar app, a traffic light, a window for every setting.*
+>
+> <img src="images/story/ch08-1.svg" width="640" alt="sam_after_dark: Everything leads off from here. uplink_guy: Which one do you like best? sam_after_dark: The little dot. It&#x27;s very small and it tells you immediately how things are going. uplink_guy: Green, yellow, red. sam_after_dark: Mine&#x27;s harder to read. Slightly different system.">
+>
+> [← Previous](Implementation-Guide) · **[Next chapter →](Tunnel-Monitor-App-Overview)**
+<!-- /story -->
+
 Native **macOS menu bar application** for the LAN-client VPN monitor: traffic-light status, **Configuration** window, operator actions, and optional dashboard — layered on `/opt/tunnel-monitor/` (LaunchDaemon + `monitor.sh`).
 
 **Repo mirror:** [docs/tunnel-monitor](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/docs/tunnel-monitor) · **Source:** [mac/app/TunnelMonitor](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac/app/TunnelMonitor)

@@ -1,5 +1,17 @@
 # Menu bar popover & actions
 
+<!-- story -->
+> ☕ **Chapter 13 of 30: The dot at the top**
+>
+> <img src="images/story/ui-up.svg" width="640" alt="Tunnel Monitor shows UP and healthy">
+>
+> <img src="images/story/ch13-2.svg" width="640" alt="sam_after_dark: Click the dot. What do you see? uplink_guy: Four checks. Tunnel, remote WAN, internet, DNS. sam_after_dark: And the buttons? uplink_guy: Force Check. sam_after_dark: That one doesn&#x27;t wait for the next five minutes. It wakes the daemon up now. uplink_guy: Do you like being made to check now? sam_after_dark: Press it and watch my face.">
+>
+> *He pressed it. She gave him a look she did not usually give away.*
+>
+> [← Previous](Tunnel-Monitor-App-Configuration-Tuning) · **[Next chapter →](Menu-Bar-App)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 The **traffic-light dot** opens a popover with live checks, issues, and operator actions. The app does not run pings — it reads `state.json` from the daemon.

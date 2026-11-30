@@ -1,5 +1,15 @@
 # Spoke-side monitoring (optional)
 
+<!-- story -->
+> ☕ **Chapter 25 of 30: The other end**
+>
+> <img src="images/story/ch25-1.svg" width="640" alt="sam_after_dark: You&#x27;ve been watching from one side. You can put a monitor at the far end too. uplink_guy: So it watches back. sam_after_dark: Every setting that pointed there now points here. Each end looks at the other. uplink_guy: Both watching. Both being watched. sam_after_dark: They don&#x27;t compare notes across sites, though. Each one speaks for itself.">
+>
+> *So she spoke for herself. She told him she'd been looking forward to nine o'clock since about seven that morning.*
+>
+> [← Previous](Workflow-Diagrams) · **[Next chapter →](Spoke-Templates)**
+<!-- /story -->
+
 **Optional** symmetric monitors at the **remote UniFi gateway** (and optionally a LAN Mac at the remote site). Complements hub-side monitoring without replacing it.
 
 Uses the same packages as the hub:

@@ -1,5 +1,23 @@
 # WAN Guard + OpenVPN on dual-WAN hubs
 
+<!-- story -->
+> ☕ **Chapter 28 of 30: Falling back**
+>
+> *The guard's whole job was to know a bad fallback when it saw one: a backup line with a private address that looked like a connection and led nowhere.*
+>
+> <img src="images/story/ch28-1.svg" width="640" alt="sam_after_dark: It refuses to publish that. It keeps your name where it was and tells you once. uplink_guy: Doesn&#x27;t settle just because it&#x27;s there. sam_after_dark: No. uplink_guy: Did you?">
+>
+> *A bold question. He had been getting bolder all week, and she had been encouraging him shamelessly.*
+>
+> <img src="images/story/ch28-2.svg" width="640" alt="sam_after_dark: Once. I don&#x27;t publish that address anymore.">
+>
+> *He nodded, or his shoulders did.*
+>
+> <img src="images/story/ch28-3.svg" width="640" alt="uplink_guy: I&#x27;m not a backup line, Sam. sam_after_dark: I&#x27;m beginning to see that.">
+>
+> [← Previous](WAN-Guard-Install) · **[Next chapter →](OpenVPN-Site-to-Site-Migration)**
+<!-- /story -->
+
 Protect **`REPLACE_WITH_HUB_DDNS_HOSTNAME`** on the **local hub** when **primary public WAN** fails over to a **CGNAT backup**. Without this guard, DDNS can publish a **private** address; the spoke’s **`Spoke-to-Hub-OpenVPN`** tunnel then dials an unroutable target and drops or flaps.
 
 Package: [wan-guard](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/unifi/wan-guard)

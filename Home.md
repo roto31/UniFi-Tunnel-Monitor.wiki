@@ -1,3 +1,21 @@
+<!-- story -->
+## The night the tunnel went down
+
+*Adults-only fiction. Everyone in it is a grown-up and there by choice.*
+
+**Sam** runs a one-woman network operations center by day and a very popular room by night. **uplink_guy** only meant to complain about his VPN.
+
+**[Read how it started on the main page](https://github.com/roto31/UniFi-Tunnel-Monitor#the-night-the-tunnel-went-down)**. The documentation below each chapter is all business. The people above it are not.
+
+> ☕ **Chapter 1 of 30: Welcome in**
+>
+> *He had asked for all of it. Sam took him at his word, tied the robe in a knot that was never going to hold, and pulled up the front page.*
+>
+> <img src="images/story/ch01-1.svg" width="640" alt="sam_after_dark: This is where you come in. uplink_guy: Do you say that to everyone? sam_after_dark: Everyone else stays in the main room.">
+>
+> **[Next chapter →](Documentation-Index)**
+<!-- /story -->
+
 Welcome to the **UniFi Tunnel Monitor** wiki.
 
 Two-sided **site-to-site VPN health monitoring** for UniFi networks: a **gateway monitor** (systemd on your local hub) plus a **Mac LAN client monitor** (launchd, SwiftBar, email dedup). Optional **WAN Guard** protects hub DDNS on dual-WAN setups. **OpenVPN migration** guidance when upstream modems block IPsec.

@@ -1,5 +1,17 @@
 # Troubleshooting decision tree diagrams
 
+<!-- story -->
+> ☕ **Chapter 22 of 30: Pick a branch**
+>
+> *Same trees, drawn out. He followed one with his finger on the screen. She followed his finger.*
+>
+> <img src="images/story/ch22-1.svg" width="640" alt="uplink_guy: This branch goes a long way down. sam_after_dark: Some of them do. uplink_guy: How far does yours go? sam_after_dark: With the right person? I haven&#x27;t found the last page.">
+>
+> *She had meant it to sound like a line. It came out like the truth, and she moved quickly to the next page.*
+>
+> [← Previous](Troubleshooting-Decision-Trees) · **[Next chapter →](Tunnel-Monitor-App-Troubleshooting)**
+<!-- /story -->
+
 Mermaid flowcharts for every branch in [[Troubleshooting-Decision-Trees]]. **First match wins** unless noted.
 
 Text tables: [[Troubleshooting-Decision-Trees]] · Step-by-step: [[Troubleshooting]] · General workflows: [[Workflow-Diagrams]]

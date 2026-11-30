@@ -1,5 +1,15 @@
 # Getting started
 
+<!-- story -->
+> ☕ **Chapter 3 of 30: Local and remote**
+>
+> <img src="images/story/ch03-1.svg" width="640" alt="sam_after_dark: First thing to settle. One end is local, one is remote. Which are you? uplink_guy: Local. The remote end is my brother&#x27;s place. sam_after_dark: So you&#x27;re here and the thing you want is far away. uplink_guy: Story of my week. sam_after_dark: It&#x27;s a tunnel, honey. Distance is the whole point. What matters is whether anything gets through.">
+>
+> *He wrote that down. With a pen. She heard it.*
+>
+> [← Previous](Documentation-Index) · **[Next chapter →](Repository-Overview)**
+<!-- /story -->
+
 Overview for UniFi operators who want **redundant VPN health monitoring** between two sites, with optional **OpenVPN** and **dual-WAN DDNS protection**.
 
 ---

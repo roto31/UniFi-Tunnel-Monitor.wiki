@@ -1,5 +1,19 @@
 # Troubleshooting
 
+<!-- story -->
+> ☕ **Chapter 20 of 30: When it goes wrong**
+>
+> *Four nights later, it dropped. Her phone lit before his message did.*
+>
+> <img src="images/story/ui-down.svg" width="640" alt="Tunnel Monitor shows DOWN: tunnel down, while both internet checks and DNS pass">
+>
+> <img src="images/story/ch20-2.svg" width="640" alt="uplink_guy: It&#x27;s down. sam_after_dark: I know. Are you swearing? uplink_guy: No. I read the diagnosis. TUNNEL DOWN. Their internet&#x27;s fine, the name&#x27;s right. sam_after_dark: So? uplink_guy: So it&#x27;s the tunnel, and I&#x27;m not rebooting three things for fun.">
+>
+> *He was calm. Organized. He had pushed his sleeves up. She noted it professionally, and then not.*
+>
+> [← Previous](UniFi-Gateway-Monitor) · **[Next chapter →](Troubleshooting-Decision-Trees)**
+<!-- /story -->
+
 Dual-audience guide: **quick steps** for beginners, **technical depth** for advanced operators.
 
 Alert diagnoses appear in **email subjects** and Mac **banner titles**. Match your symptom below.

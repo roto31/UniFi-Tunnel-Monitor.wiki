@@ -1,5 +1,15 @@
 # Configuration — tuning & notifications
 
+<!-- story -->
+> ☕ **Chapter 12 of 30: Thresholds**
+>
+> <img src="images/story/ch12-1.svg" width="640" alt="sam_after_dark: Failure threshold. Default is three. uplink_guy: Meaning three misses before it tells me. sam_after_dark: About fifteen minutes. One miss is a hiccup. uplink_guy: Can I raise it? sam_after_dark: You can. I wouldn&#x27;t. Some of us have put up with a very high threshold and regretted it. uplink_guy: What&#x27;s your threshold? sam_after_dark: For what? uplink_guy: For being asked things. sam_after_dark: Higher than you&#x27;d think. You got past it.">
+>
+> *She picked the banner sound for him, slowly, playing each one twice.*
+>
+> [← Previous](Tunnel-Monitor-App-Configuration-Topology) · **[Next chapter →](Tunnel-Monitor-App-Menu-Bar)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App) · Configuration window
 
 ![Tuning and notifications](https://raw.githubusercontent.com/roto31/UniFi-Tunnel-Monitor/main/docs/tunnel-monitor/images/setup-tuning.png)

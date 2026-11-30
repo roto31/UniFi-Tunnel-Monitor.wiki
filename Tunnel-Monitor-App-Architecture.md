@@ -1,5 +1,17 @@
 # Tunnel Monitor.app — architecture & diagrams
 
+<!-- story -->
+> ☕ **Chapter 17 of 30: One cycle**
+>
+> *A flow diagram. Check, classify, record, alert. Then round again.*
+>
+> <img src="images/story/ch17-1.svg" width="640" alt="sam_after_dark: It checks, it makes a fuss if it has to, it recovers, and five minutes later it&#x27;s ready to go again. uplink_guy: Five minutes. sam_after_dark: Problem? uplink_guy: Just admiring the recovery time.">
+>
+> *The meter in the corner ticked over into its third hour. She angled the screen so she couldn't see it.*
+>
+> [← Previous](Tunnel-Monitor-App-Settings) · **[Next chapter →](macOS-Monitor)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 Mac LAN-client stack: **Tunnel Monitor.app** + `/opt/tunnel-monitor/`. For gateway monitors and WAN Guard, see [[Architecture]].

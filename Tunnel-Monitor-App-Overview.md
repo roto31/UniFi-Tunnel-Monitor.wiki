@@ -1,5 +1,17 @@
 # Tunnel Monitor.app — overview
 
+<!-- story -->
+> ☕ **Chapter 9 of 30: What it does and doesn't**
+>
+> *She had a list of what the app didn't do. She read it out firmly, partly for him.*
+>
+> <img src="images/story/ch09-1.svg" width="640" alt="sam_after_dark: It does not replace the monitor. It does not run the pings. It shows you what&#x27;s happening and gives you buttons. uplink_guy: Honest about its limits. sam_after_dark: I like it when everyone says up front what&#x27;s on offer. uplink_guy: What&#x27;s on offer tonight? sam_after_dark: Documentation.">
+>
+> *Neither of them believed it was only that.*
+>
+> [← Previous](Tunnel-Monitor-App) · **[Next chapter →](Tunnel-Monitor-App-Setup)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 ## Why it exists

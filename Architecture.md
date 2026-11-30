@@ -1,5 +1,15 @@
 # Architecture
 
+<!-- story -->
+> ☕ **Chapter 5 of 30: How it fits together**
+>
+> *The diagram had boxes and arrows. Sam traced the arrows with the cursor, unhurried, and talked in a voice she usually saved for after hours.*
+>
+> <img src="images/story/ch05-1.svg" width="640" alt="sam_after_dark: The monitor decides. The state file remembers. Everything else just reads it. uplink_guy: The app doesn&#x27;t check anything itself? sam_after_dark: It only looks. The work happens underneath, whether anyone&#x27;s watching or not. uplink_guy: I&#x27;d rather someone was watching. sam_after_dark: I know you would.">
+>
+> [← Previous](Repository-Overview) · **[Next chapter →](Network-Overview)**
+<!-- /story -->
+
 This document explains how the monitoring stack fits together:
 
 - **UniFi gateway monitor** (systemd on local hub)

@@ -1,5 +1,17 @@
 # Public documentation index
 
+<!-- story -->
+> ☕ **Chapter 2 of 30: Everything, in order**
+>
+> *An index. She had written it herself at three in the morning, and then alphabetized something else because she couldn't stop.*
+>
+> <img src="images/story/ch02-1.svg" width="640" alt="uplink_guy: You have a table for which audience reads what first. sam_after_dark: I like knowing what someone wants before I give it to them. uplink_guy: What audience am I? sam_after_dark: I&#x27;m still taking notes.">
+>
+> *Behind her, the closet was organized on exactly the same principle. He had clearly just worked that out.*
+>
+> [← Previous](Home) · **[Next chapter →](Getting-Started)**
+<!-- /story -->
+
 Guides for UniFi users replicating **two-sided VPN health monitoring**, **OpenVPN site-to-site** (when IPsec is blocked), and **WAN Guard** (dual-WAN DDNS protection).
 
 All examples use **placeholders**. Configure real values via [[Placeholders-Reference]].

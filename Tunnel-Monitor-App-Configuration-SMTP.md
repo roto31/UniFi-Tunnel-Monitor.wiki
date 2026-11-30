@@ -1,5 +1,25 @@
 # Configuration — SMTP
 
+<!-- story -->
+> 🔒 **Under the covers: Sam**
+>
+> *After "never met him," chapter 15*
+>
+> 💭 *Never met him. Said it so fast. A lie that quick has been sitting by the door for a while.*
+>
+> 💭 *That ticket is closed. It has been closed. He doesn't get one more word out of me, and he doesn't get a chapter.*
+>
+> 💭 *I told the router guy. Why did I tell the router guy?*
+>
+> 💭 *Because he didn't grab for the rest of it. He just waited.*
+>
+> 💭 *There are things I've typed to people at two in the morning and never sent. This one went. App-specific password. No taking it back.*
+>
+> 💭 *Look at him. Glad. I don't need the camera one inch higher to know it.*
+>
+> [← Previous](Tunnel-Monitor-App-Configuration-Gateway-SSH) · **[Next →](Placeholders-Reference)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App) · Configuration window
 
 Open **Configuration** via **Setup…** in [[Tunnel-Monitor-App-Menu-Bar]] or on first launch.

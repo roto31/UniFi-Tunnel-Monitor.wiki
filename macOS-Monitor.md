@@ -1,5 +1,17 @@
 # Mac side — Tunnel Monitor (launchd + SwiftBar)
 
+<!-- story -->
+> ☕ **Chapter 18 of 30: The one that only looks**
+>
+> *His Mac was up next. He installed it while she watched, which turned out to be his favorite way to do anything.*
+>
+> <img src="images/story/ch18-1.svg" width="640" alt="sam_after_dark: This side never fixes a thing. It can&#x27;t restart your VPN. It pings, it asks the gateway what it thinks, and it tells you the truth. uplink_guy: What if they disagree? sam_after_dark: It says so. DISAGREEMENT. Router swears it&#x27;s up, client can&#x27;t get through. uplink_guy: Who do you believe? sam_after_dark: Whoever&#x27;s actually on the receiving end.">
+>
+> *He ran the check by hand. Healthy. Then he ran it again, for her, at an entirely unnecessary pace.*
+>
+> [← Previous](Tunnel-Monitor-App-Architecture) · **[Next chapter →](UniFi-Gateway-Monitor)**
+<!-- /story -->
+
 A macOS LaunchDaemon that pings a site-to-site IPsec VPN from a **LAN client
 perspective**, deduplicates against a sibling monitor on the UniFi gateway,
 and exposes status to a SwiftBar menu-bar plugin and a `tunnel-check` CLI.

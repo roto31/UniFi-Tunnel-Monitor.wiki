@@ -1,5 +1,17 @@
 # Spoke-side monitoring (sanitized templates)
 
+<!-- story -->
+> ☕ **Chapter 26 of 30: Fill in the blanks**
+>
+> *The templates were mostly blanks waiting for somebody's real values.*
+>
+> <img src="images/story/ch26-1.svg" width="640" alt="uplink_guy: You&#x27;ve got a blank label in your closet. sam_after_dark: You really do notice things. uplink_guy: What goes there? sam_after_dark: It&#x27;s for a mood I haven&#x27;t had yet. uplink_guy: How will you know when you have? sam_after_dark: I&#x27;ll want to write something down.">
+>
+> *The marker was on her desk. It had been on her desk since Tuesday.*
+>
+> [← Previous](Spoke-Monitoring) · **[Next chapter →](WAN-Guard-Install)**
+<!-- /story -->
+
 Optional **remote-site** monitors that complement hub-side [[UniFi-Gateway-Monitor]] and [[macOS-Monitor]].
 
 **WAN Guard stays on the hub only** — do not install [wan-guard](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/unifi/wan-guard) on the spoke.

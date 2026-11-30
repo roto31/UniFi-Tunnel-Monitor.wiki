@@ -1,5 +1,19 @@
 # Tunnel Monitor.app — troubleshooting
 
+<!-- story -->
+> ☕ **Chapter 23 of 30: Red when they say green**
+>
+> <img src="images/story/ch23-1.svg" width="640" alt="uplink_guy: My router page says connected. The dot says no. sam_after_dark: Then something is telling you it&#x27;s fine when it isn&#x27;t. uplink_guy: Do you do that? sam_after_dark: Out there? Sometimes. It&#x27;s the job. uplink_guy: In here?">
+>
+> *She considered the lens. The robe was warm, the room was quiet, and she was happier than she knew what to do with.*
+>
+> <img src="images/story/ch23-2.svg" width="640" alt="sam_after_dark: In here, no.">
+>
+> *He didn't type anything for a full minute. He didn't need to.*
+>
+> [← Previous](Troubleshooting-Decision-Tree-Diagrams) · **[Next chapter →](Workflow-Diagrams)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 App-specific issues first; daemon/CLI issues: [[macOS-Monitor]] and [[Tunnel-Monitor-App-Architecture]] alert flow.

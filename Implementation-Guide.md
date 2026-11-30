@@ -1,5 +1,15 @@
 # Implementation guide
 
+<!-- story -->
+> ☕ **Chapter 7 of 30: Phase by phase**
+>
+> <img src="images/story/ch07-1.svg" width="640" alt="sam_after_dark: Phase zero. Gather everything you need before you start. uplink_guy: I like to just dive in. sam_after_dark: Not with me, you don&#x27;t. Phase one, get the tunnel working. Phase two, put something on it that watches. uplink_guy: And phase three? sam_after_dark: You&#x27;ll find out when you&#x27;ve done two properly.">
+>
+> *He did phase zero twice. She watched his hands the whole time and called it supervision.*
+>
+> [← Previous](Network-Overview) · **[Next chapter →](Tunnel-Monitor-App)**
+<!-- /story -->
+
 Step-by-step replication for UniFi site-to-site VPN monitoring. Uses **placeholder** values — map them in [[Placeholders-Reference]].
 
 ---

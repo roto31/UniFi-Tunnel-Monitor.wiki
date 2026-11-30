@@ -1,5 +1,17 @@
 # Troubleshooting decision trees
 
+<!-- story -->
+> ☕ **Chapter 21 of 30: If this, then that**
+>
+> <img src="images/story/ch21-1.svg" width="640" alt="sam_after_dark: If the dot&#x27;s red, then what? uplink_guy: Read the diagnosis. sam_after_dark: If it says DDNS drift? uplink_guy: Fix the record. sam_after_dark: If I say stop? uplink_guy: Then I stop. sam_after_dark: If I don&#x27;t say stop?">
+>
+> *His camera showed him thinking about it very hard.*
+>
+> <img src="images/story/ch21-2.svg" width="640" alt="uplink_guy: First matching branch wins. sam_after_dark: Good answer.">
+>
+> [← Previous](Troubleshooting) · **[Next chapter →](Troubleshooting-Decision-Tree-Diagrams)**
+<!-- /story -->
+
 **If [symptom], then [action].** First matching branch wins unless noted.
 
 Companion pages: [[Troubleshooting]] (step-by-step), [[Troubleshooting-Decision-Tree-Diagrams]] (Mermaid for each tree), [[Workflow-Diagrams]], [[Network-Overview]], [[Architecture]].

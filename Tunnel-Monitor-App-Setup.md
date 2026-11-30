@@ -1,5 +1,15 @@
 # Tunnel Monitor.app — setup & installation
 
+<!-- story -->
+> ☕ **Chapter 10 of 30: Setting up**
+>
+> <img src="images/story/ch10-1.svg" width="640" alt="sam_after_dark: Two ways in. The package, or the install script. uplink_guy: Which is easier? sam_after_dark: The package. Double-click and let it happen. uplink_guy: Which would you do? sam_after_dark: The script. I like to see every line go by.">
+>
+> *He chose the script. The man was trying to impress her, and the maddening part was that it was working.*
+>
+> [← Previous](Tunnel-Monitor-App-Overview) · **[Next chapter →](Tunnel-Monitor-App-Configuration-Topology)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 ## Prerequisites

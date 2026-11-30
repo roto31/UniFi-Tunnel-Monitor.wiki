@@ -1,5 +1,17 @@
 # UniFi gateway side — Tunnel Monitor (Linux + systemd)
 
+<!-- story -->
+> ☕ **Chapter 19 of 30: The one that gets back up**
+>
+> *The next night he was in her room before she'd finished lighting it. She was not late. She had been ready for an hour and was not discussing that.*
+>
+> <img src="images/story/ch19-1.svg" width="640" alt="sam_after_dark: Gateway side. It&#x27;s off by default, so listen. When the tunnel drops, it can bring the interface up, reload, and bring the connection back. uplink_guy: It gets itself back up. sam_after_dark: Three failed tries, then it stops. Thirty minutes between rounds. Six rounds a day, maximum. uplink_guy: Six. sam_after_dark: If something needs it more than a few times a day, I want to know what&#x27;s going on with it. uplink_guy: What if there&#x27;s nothing wrong with it? What if it&#x27;s just keen?">
+>
+> *Sam adjusted a light that did not need adjusting.*
+>
+> [← Previous](macOS-Monitor) · **[Next chapter →](Troubleshooting)**
+<!-- /story -->
+
 A lightweight bash + systemd monitor that watches a site-to-site IPsec VPN
 from the **gateway perspective** and sends authenticated SMTP alerts when
 the tunnel goes down or recovers. Originally written for the UniFi Dream

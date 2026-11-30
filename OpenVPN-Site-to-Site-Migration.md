@@ -1,5 +1,15 @@
 # OpenVPN site-to-site migration (when IPsec is blocked)
 
+<!-- story -->
+> ☕ **Chapter 29 of 30: Another way through**
+>
+> <img src="images/story/ch29-1.svg" width="640" alt="sam_after_dark: Sometimes something upstream blocks the usual route. Ports 500 and 4500, dead. You don&#x27;t give up. You go another way. uplink_guy: OpenVPN. Shared static key. sam_after_dark: Both ends hold the same one. It only works because you each have it. uplink_guy: How do I get yours? sam_after_dark: The network key you generate yourself. uplink_guy: I wasn&#x27;t asking about the network.">
+>
+> *Sam had spent a long time being very hard to get through to. She found she had already made room.*
+>
+> [← Previous](WAN-Guard-OpenVPN-Failover) · **[Next chapter →](Build-and-Release)**
+<!-- /story -->
+
 Use this checklist when an upstream ISP modem or CGNAT path blocks **UDP 500/4500** (IPsec) but general UDP still works.
 
 **Official**

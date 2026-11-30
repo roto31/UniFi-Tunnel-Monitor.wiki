@@ -1,5 +1,25 @@
 # Configuration — gateway SSH (dedup)
 
+<!-- story -->
+> 🔒 **Under the covers: him**
+>
+> *Holding up the drawing, chapter 6*
+>
+> 💭 *Paper up. Smooth. She'll think it was an accident.*
+>
+> 💭 *She said lovely. About a network drawing. Do not react. Reacting. Keep the paper up.*
+>
+> 💭 *Everyone at work thinks I'm easy to be around. It takes all day. In here I forgot to do it and she didn't leave.*
+>
+> 💭 *I rehearsed one sentence about a router for a week. I have now said four hundred sentences. None rehearsed.*
+>
+> 💭 *She reads the other end's state so she doesn't say the same thing twice. I want to be something she checks on.*
+>
+> 💭 *She knows what I'm like when I'm quiet. She's smiling. She definitely knows.*
+>
+> [← Previous](Build-and-Release) · **[Next →](Tunnel-Monitor-App-Configuration-SMTP)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App) · Configuration window
 
 ![Gateway SSH dedup](https://raw.githubusercontent.com/roto31/UniFi-Tunnel-Monitor/main/docs/tunnel-monitor/images/setup-ssh-dedup.png)

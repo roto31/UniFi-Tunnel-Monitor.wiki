@@ -1,5 +1,15 @@
 # Settings
 
+<!-- story -->
+> ☕ **Chapter 16 of 30: Preferences**
+>
+> <img src="images/story/ch16-1.svg" width="640" alt="sam_after_dark: Poll interval. How often the app takes another look. Five, fifteen or thirty seconds. uplink_guy: It doesn&#x27;t change how often the checks run? sam_after_dark: No. Only how often you peek. uplink_guy: Five. sam_after_dark: Eager. uplink_guy: You asked for my preference. I also prefer when you&#x27;re bossy, and when you explain things, and that knee.">
+>
+> *She wrote nothing down. She did not need to.*
+>
+> [← Previous](Tunnel-Monitor-App-Dashboard) · **[Next chapter →](Tunnel-Monitor-App-Architecture)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App)
 
 **Settings** opens from the menu bar popover ([[Tunnel-Monitor-App-Menu-Bar]]). Preferences are stored in **UserDefaults** (not `config.env`).

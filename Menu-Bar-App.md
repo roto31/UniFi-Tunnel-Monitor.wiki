@@ -1,5 +1,15 @@
 # Menu Bar App — Tunnel Monitor.app (legacy short page)
 
+<!-- story -->
+> ☕ **Chapter 14 of 30: The short version**
+>
+> *There was an old page, kept because people still had it bookmarked.*
+>
+> <img src="images/story/ch14-1.svg" width="640" alt="uplink_guy: This one just points to the new pages. sam_after_dark: It was the first draft. Short, did the job, nobody&#x27;s favorite. uplink_guy: You kept it. sam_after_dark: I don&#x27;t throw things out. I label them. uplink_guy: I&#x27;ve seen. What&#x27;s the blank one? sam_after_dark: Next page.">
+>
+> [← Previous](Tunnel-Monitor-App-Menu-Bar) · **[Next chapter →](Tunnel-Monitor-App-Dashboard)**
+<!-- /story -->
+
 > **Use the full wiki section:** [[Tunnel-Monitor-App]] (hub with screenshots, Mermaid diagrams, and a subsection per GUI surface).
 
 **Repo docs:** [docs/tunnel-monitor/](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/docs/tunnel-monitor) · **Source:** [`mac/app/`](https://github.com/roto31/UniFi-Tunnel-Monitor/tree/main/mac/app)

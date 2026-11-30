@@ -1,5 +1,17 @@
 # Configuration — tunnel topology
 
+<!-- story -->
+> ☕ **Chapter 11 of 30: Your shape**
+>
+> *Addresses next. His tunnel, the far end, the far end's name.*
+>
+> <img src="images/story/ch11-1.svg" width="640" alt="sam_after_dark: Tell me exactly where things are. I can&#x27;t help you if you&#x27;re vague. uplink_guy: Remote LAN gateway. Remote public address. The DDNS name. sam_after_dark: Good. If that name drifts to the wrong address, everything looks broken and you&#x27;ll blame the wrong thing. uplink_guy: I&#x27;ve done that. sam_after_dark: With the router? uplink_guy: With people.">
+>
+> *She looked at the lens for a while. Then she gave him the next field, gently.*
+>
+> [← Previous](Tunnel-Monitor-App-Setup) · **[Next chapter →](Tunnel-Monitor-App-Configuration-Tuning)**
+<!-- /story -->
+
 [← Hub](Tunnel-Monitor-App) · Configuration window
 
 ![Tunnel topology](https://raw.githubusercontent.com/roto31/UniFi-Tunnel-Monitor/main/docs/tunnel-monitor/images/setup-topology.png)

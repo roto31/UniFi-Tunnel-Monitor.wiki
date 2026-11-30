@@ -1,5 +1,17 @@
 # Workflow diagrams
 
+<!-- story -->
+> ☕ **Chapter 24 of 30: Start to finish**
+>
+> *One diagram ran from first install to recovery email. It had a beginning, a long middle and a very satisfying end.*
+>
+> <img src="images/story/ch24-1.svg" width="640" alt="sam_after_dark: Notice there&#x27;s a step after it recovers. It sends you a note. uplink_guy: Afterglow. sam_after_dark: Recovery notification. uplink_guy: With a different sound. You picked it. I heard it at work. sam_after_dark: And? uplink_guy: And I lost the whole meeting.">
+>
+> *She was unbearably pleased about this for the rest of the evening.*
+>
+> [← Previous](Tunnel-Monitor-App-Troubleshooting) · **[Next chapter →](Spoke-Monitoring)**
+<!-- /story -->
+
 Mermaid diagrams for monitoring, failover, and incident response. Uses **placeholder** addresses ([[Placeholders-Reference]]). Render on GitHub wiki, or paste into [mermaid.live](https://mermaid.live).
 
 Related: [[Architecture]], [[Network-Overview]], [[Troubleshooting-Decision-Trees]], [[Troubleshooting]].
