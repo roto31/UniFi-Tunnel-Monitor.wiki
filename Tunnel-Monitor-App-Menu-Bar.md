@@ -9,6 +9,12 @@
 >
 > *He pressed it. She gave him a look she did not usually give away.*
 >
+> <img src="images/story/readme-191-unknown.svg" width="640" alt="uplink_guy: If a row fails? sam_after_dark: Unknown. I don't make a scene over a missed read. maya_ships_it: And it emails? sam_after_dark: No. It looks. That's all it does. uplink_guy: I like that one.">
+>
+> *The light stayed red when it should. The words finally matched the checks.*
+>
+> <img src="images/story/readme-191-lines.svg" width="640" alt="uplink_guy: When do you blame the tunnel? sam_after_dark: When the remote is still Online. maya_ships_it: And if you can't reach her rows? sam_after_dark: Unknown. Hub still reports. She doesn't pretend. jordan.thesis: Same emails? Maga_girl: Same alerts. Better title. uplink_guy: I like that one.">
+>
 > [← Previous](Tunnel-Monitor-App-Configuration-Tuning) · **[Next chapter →](Menu-Bar-App)**
 <!-- /story -->
 
@@ -25,8 +31,9 @@ The **traffic-light dot** opens a popover with live checks, issues, and operator
 | Element | Meaning |
 |---------|---------|
 | Dot color | Green / yellow / red (see [[Tunnel-Monitor-App-Architecture]]) |
-| Title | e.g. **Tunnel UP** / **Tunnel DOWN** |
-| Subtitle | Diagnosis + `down_since` when applicable |
+| Headline | Site summary from raw checks (Home / Remote / VPN) — not a blunt Tunnel DOWN when the remote site is offline |
+| Three lines | Home site · Remote site · VPN tunnel |
+| Caption | Diagnosis + `down_since` when applicable |
 
 ---
 

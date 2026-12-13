@@ -9,6 +9,12 @@
 >
 > *He ran the check by hand. Healthy. Then he ran it again, for her, at an entirely unnecessary pace.*
 >
+> <img src="images/story/readme-191-aside.svg" width="640" alt="jordan.thesis: Full? Maga_girl: Don't ask her. Watch the card. jordan.thesis: Four rows. Maga_girl: Stay on the demo.">
+>
+> *Maga kept him on the demo. Sam kept the title honest.*
+>
+> <img src="images/story/readme-191-headline.svg" width="640" alt="sam_after_dark: Title used to say Tunnel DOWN for everything red. uplink_guy: Even when the far site went dark? sam_after_dark: Especially then. Wrong blame. Fixed. maya_ships_it: So what's the title now? sam_after_dark: Home. Remote. VPN. In that order. alex.freelance: Remote site offline — power or internet. sam_after_dark: Only if DNS still matches. Else unknown.">
+>
 > [← Previous](Tunnel-Monitor-App-Architecture) · **[Next chapter →](UniFi-Gateway-Monitor)**
 <!-- /story -->
 

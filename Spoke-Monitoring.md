@@ -7,6 +7,12 @@
 >
 > *So she spoke for herself. She told him she'd been looking forward to nine o'clock since about seven that morning.*
 >
+> <img src="images/story/readme-191-full.svg" width="640" alt="sam_after_dark: One card. Four things. I like a full room. maya_ships_it: Of course you do. uplink_guy: What's on it? sam_after_dark: Hub monitor. Home WAN ping. Spoke monitor. Policy route. Nothing twice. alex.freelance: Full as in complete. sam_after_dark: That too.">
+>
+> *She kept going. Same room. Better title.*
+>
+> <img src="images/story/readme-191-headline.svg" width="640" alt="sam_after_dark: Title used to say Tunnel DOWN for everything red. uplink_guy: Even when the far site went dark? sam_after_dark: Especially then. Wrong blame. Fixed. maya_ships_it: So what's the title now? sam_after_dark: Home. Remote. VPN. In that order. alex.freelance: Remote site offline — power or internet. sam_after_dark: Only if DNS still matches. Else unknown.">
+>
 > [← Previous](Workflow-Diagrams) · **[Next chapter →](Spoke-Templates)**
 <!-- /story -->
 
@@ -102,6 +108,16 @@ Or same as [[macOS-Monitor]], with:
 ## Tailscale
 
 Use Tailscale (or similar) for **operator SSH** when site-to-site VPN is down. Health checks should still use LAN/VPN paths to gateway and tunnel targets, not Tailscale IPs.
+
+---
+
+## Gateway add-ons (1.9.1)
+
+The hub Mac menu shows one **Gateway add-ons** card: hub tunnel monitor, home WAN ping (spoke pings the hub WAN already in spoke config), spoke tunnel monitor (`SPOKE_MONITOR_ENABLED`), and the policy-route check. Set `SPOKE_GATEWAY_LABEL` to name the spoke. Unreadable rows are **unknown**. They never change diagnosis or email. Allow IPv4 echo request External → Gateway on the hub so the spoke can tell tunnel down from hub internet down.
+
+## Site summary (1.9.1)
+
+The popover headline is **Home / Remote / VPN** from raw checks — not a blunt Tunnel DOWN when the remote site is offline. Display only. When the tunnel is down, hub add-on rows keep reporting; spoke rows show **unknown**.
 
 ---
 
