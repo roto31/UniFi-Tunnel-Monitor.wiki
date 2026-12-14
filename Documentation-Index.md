@@ -40,6 +40,7 @@ All examples use **placeholders**. Configure real values via [[Placeholders-Refe
 | [[Spoke-Templates]] | Spoke config templates + deploy scripts |
 | [[macOS-Monitor]] | Mac / LAN-client install + CLI |
 | [[No-IP-Far-End-Updater]] | Optional Mac No-IP updater → `REMOTE_WAN_IP_FILE` (Mermaid) |
+| [[Apple-TV-Failover-with-Tailscale]] | Optional Apple TV VLAN failover via Tailscale exit node |
 | [[Tunnel-Monitor-App]] | **Tunnel Monitor.app** hub (GUI docs + screenshots) |
 | [[Tunnel-Monitor-App-Overview]] | GUI overview |
 | [[Tunnel-Monitor-App-Architecture]] | GUI architecture (Mermaid) |

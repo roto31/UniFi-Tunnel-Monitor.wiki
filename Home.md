@@ -90,6 +90,7 @@ Full guide with screenshots and Mermaid diagrams: **[[Tunnel-Monitor-App]]** hub
 |------|-------------|
 | [[macOS-Monitor]] | Mac install, CLI, alert runbook, failure drills |
 | [[No-IP-Far-End-Updater]] | Optional Mac No-IP updater for the far WAN + `REMOTE_WAN_IP_FILE` |
+| [[Apple-TV-Failover-with-Tailscale]] | Optional TV VLAN Tailscale path when home ISP is down |
 | [[Menu-Bar-App]] | Legacy short reference → see [[Tunnel-Monitor-App]] |
 | [[UniFi-Gateway-Monitor]] | Gateway install, CLI, alert runbook |
 | [[Spoke-Monitoring]] | Optional spoke gateway + remote LAN monitors |

@@ -33,6 +33,7 @@
 30. [Build slowly, then release](Build-and-Release)
 
 - [Bonus: Your input, her end](No-IP-Far-End-Updater)
+- [Build notes: Not a backup line](Apple-TV-Failover-with-Tailscale)
 
 **🔒 Afterword: Under the covers**
 
@@ -84,6 +85,7 @@
 ### Deploy guides
 - [macOS monitor](macOS-Monitor)
 - [No-IP far-end updater](No-IP-Far-End-Updater)
+- [Apple TV failover (Tailscale)](Apple-TV-Failover-with-Tailscale)
 - [Menu bar app (legacy)](Menu-Bar-App)
 - [UniFi gateway monitor](UniFi-Gateway-Monitor)
 - [Spoke monitoring](Spoke-Monitoring)
